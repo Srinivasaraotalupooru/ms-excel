@@ -3,7 +3,7 @@
 ## DueDate Formatting
 
 1. Select the range of cells in a column for which the formatting should apply
-2. On the `Home` tab, goto `Conditional Formatting` and slelect `New Rule`
+2. On the `Home` tab, goto `Conditional Formatting` and slelect `New Rule` </br>
     <img width="446" height="190" alt="image-3" src="https://github.com/user-attachments/assets/56879f14-980a-4d59-bf14-aefbc335b219" />
 
 
